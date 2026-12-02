@@ -28,3 +28,7 @@ Run the Rust tests with `cargo test --locked`.
 ## Future work
 
 Compiler trace import, critical-path analysis and incremental invalidation explanations are future work.
+
+## Input limits
+
+Standard input is limited to 1 MiB.
