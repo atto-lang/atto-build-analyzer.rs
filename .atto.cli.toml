@@ -1,0 +1,16 @@
+# Packaging descriptor only; not release-qualified.
+schema_version = "1"
+
+[package]
+name = "atto-build-analyzer"
+version = "0.1.0"
+kind = "cli"
+description = "AttoLang build-analyzer CLI (existing bounded implementation)"
+license = "UNLICENSED"
+
+[package.repository]
+vcs = "git"
+url = "https://github.com/atto-lang/atto-build-analyzer.rs"
+
+[cli]
+name = "atto-build-analyzer"
